@@ -2,12 +2,17 @@
 
 Création d'un framework php (Symfony like). Projet de formation suivi par l'intervenant Dorian SZENBERG de l'Institut G4 dans le cadre de l'apprentissage des frameworks et de l'architecture MVC.
 
+```
+./Base fournie/          # Contient les fichiers originaux de l'intervenant
+./Mise en pratique/      # Contient les fichiers modifiés par RIBOTE--MORAL Noa
+
+```
+
 # Séance 4 · On fabrique notre framework
 
 **Module :** Algorithmique, MVC & Code · Bachelor 1 · Institut G4 Lyon
-**En binôme** · PHP 8.2 ou plus, comme pour le portfolio
+**En binôme** · PHP 8.2 ou plus
 
-Dans le portfolio, chaque page PHP faisait tout : lire les données, les filtrer, afficher le HTML.
 Aujourd'hui on range le code comme le fait Symfony : un modèle, des vues, des contrôleurs,
 et une seule porte d'entrée pour toutes les requêtes.
 
