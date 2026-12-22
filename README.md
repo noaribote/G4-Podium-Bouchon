@@ -15,8 +15,7 @@ Création d'un framework php (Symfony like). Projet de formation suivi par l'int
 
 # Séance 4 · On fabrique notre framework
 
-**Module :** Algorithmique, MVC & Code · Bachelor 1 · Institut G4 Lyon
-**En binôme** · PHP 8.2 ou plus
+**Module :** Algorithmique, MVC & Code · Bachelor 1 · Institut G4 Lyon · PHP 8.2 ou plus
 
 Aujourd'hui on range le code comme le fait Symfony : un modèle, des vues, des contrôleurs,
 et une seule porte d'entrée pour toutes les requêtes.
