@@ -2,9 +2,14 @@
 
 Création d'un framework php (Symfony like). Projet de formation suivi par l'intervenant Dorian SZENBERG de l'Institut G4 dans le cadre de l'apprentissage des frameworks et de l'architecture MVC.
 
+## Structure
+
 ```
-./Base fournie/          # Contient les fichiers originaux de l'intervenant
-./Mise en pratique/      # Contient les fichiers modifiés par RIBOTE--MORAL Noa
+.
+├── README.md
+├── LICENSE
+├── Base fournie/          # Contient les fichiers originaux de l'intervenant
+└── Mise en pratique/      # Contient les fichiers modifiés par RIBOTE--MORAL Noa
 
 ```
 
