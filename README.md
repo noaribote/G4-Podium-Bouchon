@@ -1,6 +1,6 @@
 # Institut G4 - Projet de formation
 
-Projet de formation suivi par l'intervenant Dorian SZENBERG de l'Institut G4 dans le cadre de l'apprentissage des frameworks et de l'architecture MVC.
+Création d'un framework php (Symfony like). Projet de formation suivi par l'intervenant Dorian SZENBERG de l'Institut G4 dans le cadre de l'apprentissage des frameworks et de l'architecture MVC.
 
 # Séance 4 · On fabrique notre framework
 
