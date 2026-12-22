@@ -9,7 +9,7 @@ Création d'un framework php (Symfony like). Projet de formation suivi par l'int
 ├── README.md
 ├── LICENSE
 ├── Base fournie/          # Contient les fichiers originaux de l'intervenant
-└── Mise en pratique/      # Contient les fichiers modifiés par RIBOTE--MORAL Noa
+└── Pratique/              # Contient les fichiers modifiés par RIBOTE--MORAL Noa
 
 ```
 
