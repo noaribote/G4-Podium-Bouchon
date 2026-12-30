@@ -14,6 +14,13 @@ Création d'un framework php (Symfony like). Projet de formation suivi par l'int
 
 ```
 
+## Progression
+
+- [x] Etape 1
+- [x] Etape 2
+- [ ] Etape 3
+- [ ] Etape 4
+
 # Séance 4 · On fabrique notre framework
 
 **Module :** Algorithmique, MVC & Code · Bachelor 1 · Institut G4 Lyon · PHP 8.2 ou plus
