@@ -16,6 +16,8 @@ Création d'un framework php (Symfony like). Projet de formation suivi par l'int
 
 ## Progression
 
+Le travail à réaliser est décrit dans le dossier ``.todo/``.
+
 - [x] Etape 1
 - [x] Etape 2
 - [ ] Etape 3
