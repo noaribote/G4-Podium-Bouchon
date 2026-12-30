@@ -8,6 +8,7 @@ Création d'un framework php (Symfony like). Projet de formation suivi par l'int
 .
 ├── README.md
 ├── LICENSE
+├── .todo/                 # Contient le travail à réaliser par étapes
 ├── Base fournie/          # Contient les fichiers originaux de l'intervenant
 └── Pratique/              # Contient les fichiers modifiés par RIBOTE--MORAL Noa
 
