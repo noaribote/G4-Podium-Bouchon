@@ -22,6 +22,10 @@ Le travail à réaliser est décrit dans les images de ``.todo/``. La réalisati
 - [x] Etape 2
 - [ ] Etape 3
 - [ ] Etape 4
+- [ ] Etape 5
+- [ ] Etape 6
+- [ ] Etape 7
+- [ ] Etape BONUS
 
 # Séance 4 · On fabrique notre framework
 
